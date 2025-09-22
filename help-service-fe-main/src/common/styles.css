@@ -1,0 +1,7 @@
+.table-row-even {
+  background-color: #f0f5ff; /* Light green for even rows */
+}
+
+.table-row-odd {
+  background-color: #f8f3ff; /* Light orange for odd rows */
+}
